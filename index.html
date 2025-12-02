@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tripadvisor Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-owl"></i> <span>Tripadvisor</span>
+            </div>
+
+            <nav>
+                <a href="#" class="nav-item">Discover</a>
+                <a href="#" class="nav-item">Trips</a>
+                <a href="#" class="nav-item">Review</a>
+                <a href="#" class="nav-item">More</a>
+            </nav>
+
+            <div class="user-actions">
+                <div class="currency-globe">
+                    <i class="fa-solid fa-globe"></i> <span>INR</span>
+                </div>
+                <div class="user-avatar">
+                    <img src="images/image 29.jpg" alt="Profile">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <h1 class="headline">Where to?</h1>
+
+        <div class="tabs-container">
+            <div class="tab active">
+                <i class="fa-solid fa-house"></i> <span>Search All</span>
+            </div>
+            <div class="tab">
+                <i class="fa-solid fa-bed"></i> <span>Hotels</span>
+            </div>
+            <div class="tab">
+                <i class="fa-solid fa-camera"></i> <span>Things to Do</span>
+            </div>
+            <div class="tab">
+                <i class="fa-solid fa-utensils"></i> <span>Restaurants</span>
+            </div>
+        </div>
+
+        <div class="search-bar-wrapper">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" placeholder="Places to go, things to do, hotels...">
+            <button class="btn-search">Search</button>
+        </div>
+    </section>
+
+    <section class="promo-section">
+        <div class="promo-container">
+            
+            <div class="promo-image">
+                <img src="images/image 1.jpg" alt="Northern Lights">
+                <div class="image-tag">@teapottwins</div>
+            </div>
+
+            <div class="promo-content">
+                <h2>Find things to do for everything you're into</h2>
+                <p>Browse 400,000+ experiences and book with us.</p>
+                <button class="btn-book">Book now</button>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- ====== Interests / Categories Section ====== -->
+<section class="interests-section">
+  <div class="container">
+    <h2 class="section-title">Find things to do by interest</h2>
+    <p class="section-subtitle">Whatever you're into, we've got it</p>
+
+    <div class="interests-grid">
+      <a class="interest-card" href="#">
+        <img src="images/image 2.jpg" alt="Outdoors">
+        <div class="interest-overlay">
+          <span class="interest-title">Outdoors</span>
+        </div>
+      </a>
+
+      <a class="interest-card" href="#">
+        <img src="images/image 3.jpg" alt="Food">
+        <div class="interest-overlay">
+          <span class="interest-title">Food</span>
+        </div>
+      </a>
+
+      <a class="interest-card" href="#">
+        <img src="images/image 4.jpg" alt="Culture">
+        <div class="interest-overlay">
+          <span class="interest-title">Culture</span>
+        </div>
+      </a>
+
+      <a class="interest-card" href="#">
+        <img src="images/image 5.jpg" alt="Water">
+        <div class="interest-overlay">
+          <span class="interest-title">Water</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====== Recommendations / Cards Carousel ====== -->
+<section class="recommendations-section">
+  <div class="container">
+    <h2 class="section-title small">You might like these</h2>
+    <p class="section-subtitle">More things to do in Almaty</p>
+
+    <div class="cards-row-wrapper">
+      <button class="carousel-btn left" aria-label="previous">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+
+      <div class="cards-row">
+        <!-- Card 1 -->
+        <article class="place-card">
+          <div class="place-img-wrap">
+            <img src="images/image 6.jpg" alt="Park Kok Tobe">
+            <button class="fav-btn" aria-label="save">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+            <span class="green-badge">2025</span>
+          </div>
+
+          <div class="place-info">
+            <h3 class="place-title">Park Kok Tobe</h3>
+            <div class="rating-line">
+              <span class="rating-value">4.3</span>
+              <span class="rating-dots">
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle-half-stroke"></i>
+              </span>
+              <span class="reviews">(1,453)</span>
+            </div>
+            <p class="place-category">Amusement &amp; Theme Parks</p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="place-card">
+          <div class="place-img-wrap">
+            <img src="images/image 7.jpg" alt="Park Named After Panfilov's 28 Guardsmen">
+            <button class="fav-btn" aria-label="save">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+            <span class="green-badge">2025</span>
+          </div>
+
+          <div class="place-info">
+            <h3 class="place-title">Park Named After Panfilov's 28 Guardsmen</h3>
+            <div class="rating-line">
+              <span class="rating-value">4.4</span>
+              <span class="rating-dots">
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+              </span>
+              <span class="reviews">(682)</span>
+            </div>
+            <p class="place-category">Parks</p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="place-card">
+          <div class="place-img-wrap">
+            <img src="images/image 8.jpg" alt="First President's Park">
+            <button class="fav-btn" aria-label="save">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+            <span class="green-badge">2025</span>
+          </div>
+
+          <div class="place-info">
+            <h3 class="place-title">First President's Park</h3>
+            <div class="rating-line">
+              <span class="rating-value">4.3</span>
+              <span class="rating-dots">
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle-half-stroke"></i>
+              </span>
+              <span class="reviews">(336)</span>
+            </div>
+            <p class="place-category">Parks</p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="place-card">
+          <div class="place-img-wrap">
+            <img src="images/image 9.jpg" alt="Gorky Central Park">
+            <button class="fav-btn" aria-label="save">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+            <span class="green-badge">2025</span>
+
+          </div>
+
+          <div class="place-info">
+            <h3 class="place-title">Gorky Central Park</h3>
+            <div class="rating-line">
+              <span class="rating-value">4.3</span>
+              <span class="rating-dots">
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle-half-stroke"></i>
+              </span>
+              <span class="reviews">(334)</span>
+            </div>
+            <p class="place-category">Amusement &amp; Theme Parks</p>
+          </div>
+        </article>
+
+      </div>
+
+      <button class="carousel-btn right" aria-label="next">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ====== Experiences Nearby Section ====== -->
+<section class="experiences-section">
+  <div class="container">
+    <h2 class="section-title">Explore experiences near Chennai (Madras)</h2>
+    <p class="section-subtitle">Can't-miss picks near you</p>
+
+    <div class="cards-row-wrapper">
+      <button class="carousel-btn left" aria-label="previous-experiences">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+
+      <div class="cards-row">
+        <!-- Experience Card 1 -->
+        <article class="experience-card">
+          <div class="place-img-wrap">
+            <img src="images/image 10.jpg" alt="Mahabalipuram tour">
+            <button class="fav-btn" aria-label="save">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="place-info">
+            <h3 class="place-title">Mahabalipuram tour by Tourism Ministry approved company</h3>
+            <div class="rating-line">
+              <span class="rating-value">5.0</span>
+              <span class="rating-dots">
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+              </span>
+              <span class="reviews">(337)</span>
+            </div>
+            <div class="price-line">
+              <span class="from-text">from</span>
+              <span class="price">₹9,164</span>
+              <span class="per-adult">per adult</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Experience Card 2 -->
+        <article class="experience-card">
+          <div class="place-img-wrap">
+            <img src="images/image 11.jpg" alt="Total Chennai city tour">
+            <button class="fav-btn" aria-label="save">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="place-info">
+            <h3 class="place-title">Total Chennai city tour in Private car with guide &amp; lunch by Wonder tours</h3>
+            <div class="rating-line">
+              <span class="rating-value">4.9</span>
+              <span class="rating-dots">
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle-half-stroke"></i>
+              </span>
+              <span class="reviews">(64)</span>
+            </div>
+            <div class="price-line">
+              <span class="from-text">from</span>
+              <span class="price">₹5,040</span>
+              <span class="per-adult">per adult</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Experience Card 3 -->
+        <article class="experience-card">
+          <div class="place-img-wrap">
+            <img src="images/image 12.jpg" alt="British Architecture Walk">
+            <button class="fav-btn" aria-label="save">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="place-info">
+            <h3 class="place-title">British Architecture Walk, an immersive walking tour in Chennai</h3>
+            <div class="rating-line">
+              <span class="rating-value">4.9</span>
+              <span class="rating-dots">
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle-half-stroke"></i>
+              </span>
+              <span class="reviews">(55)</span>
+            </div>
+            <div class="price-line">
+              <span class="from-text">from</span>
+              <span class="price">₹5,040</span>
+              <span class="per-adult">per adult</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Experience Card 4 -->
+        <article class="experience-card">
+          <div class="place-img-wrap">
+            <img src="images/image 13.jpg" alt="Sowcarpet Street Food">
+            <button class="fav-btn" aria-label="save">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="place-info">
+            <h3 class="place-title">Sowcarpet Street Food Walking Tour in Chennai with guide</h3>
+            <div class="rating-line">
+              <span class="rating-value">5.0</span>
+              <span class="rating-dots">
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+              </span>
+              <span class="reviews">(69)</span>
+            </div>
+            <div class="price-line">
+              <span class="from-text">from</span>
+              <span class="price">₹4,124</span>
+              <span class="per-adult">per adult</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <button class="carousel-btn right" aria-label="next-experiences">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ====== Big Cities Banner + Cards ====== -->
+<section class="holiday-section">
+  <div class="container">
+    <h2 class="section-title">Big cities, big holiday cheer</h2>
+    <p class="section-subtitle">Eat, drink, shop, and be merry</p>
+
+    <div class="bigcards-row-wrapper">
+      <button class="carousel-btn left" aria-label="previous-holiday">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+
+      <div class="cards-row bigcards-row">
+        <!-- Big Card 1 -->
+        <article class="place-card large">
+          <div class="place-img-wrap">
+            <img src="images/image 14.jpg" alt="Amsterdam Light Festival">
+            <button class="fav-btn" aria-label="save">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="place-info">
+            <span class="tiny-badge">Amsterdam</span>
+            <h3 class="place-title">Amsterdam Light Festival Canal Cruise With Unlimited Drinks</h3>
+            <div class="rating-line">
+              <span class="rating-value">4.5</span>
+              <span class="rating-dots">
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle-half-stroke"></i>
+              </span>
+              <span class="reviews">(435)</span>
+            </div>
+            <div class="price-line">
+              <span class="from-text">from</span>
+              <span class="price">₹2,701</span>
+              <span class="per-adult">per adult</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Big Card 2 -->
+        <article class="place-card large">
+          <div class="place-img-wrap">
+            <img src="images/image 15.jpg" alt="Dyker Heights Brooklyn">
+            <button class="fav-btn" aria-label="save">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="place-info">
+            <span class="tiny-badge">New York City</span>
+            <h3 class="place-title">Dyker Heights Brooklyn Christmas Lights Tour</h3>
+            <div class="rating-line">
+              <span class="rating-value">4.3</span>
+              <span class="rating-dots">
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle-half-stroke"></i>
+              </span>
+              <span class="reviews">(224)</span>
+            </div>
+            <div class="price-line">
+              <span class="from-text">from</span>
+              <span class="price">₹5,498</span>
+              <span class="per-adult">per adult</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Big Card 3 -->
+        <article class="place-card large">
+          <div class="place-img-wrap">
+            <img src="images/image 16.jpg" alt="Chicago holiday hike">
+            <button class="fav-btn" aria-label="save">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="place-info">
+            <span class="tiny-badge">Chicago</span>
+            <h3 class="place-title">Chicago-Style Holiday Hike: Festive Food and Walking Tour</h3>
+            <div class="rating-line">
+              <span class="rating-value">4.9</span>
+              <span class="rating-dots">
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle-half-stroke"></i>
+              </span>
+              <span class="reviews">(27)</span>
+            </div>
+            <div class="price-line">
+              <span class="from-text">from</span>
+              <span class="price">₹7,788</span>
+              <span class="per-adult">per adult</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Big Card 4 -->
+        <article class="place-card large">
+          <div class="place-img-wrap">
+            <img src="images/image 17.jpg" alt="Merry Ploughboys">
+            <button class="fav-btn" aria-label="save">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="place-info">
+            <span class="tiny-badge">Dublin</span>
+            <h3 class="place-title">Merry Ploughboys Irish Night Dublin Admission Ticket</h3>
+            <div class="rating-line">
+              <span class="rating-value">4.7</span>
+              <span class="rating-dots">
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle"></i>
+                <i class="fa-solid fa-circle-half-stroke"></i>
+              </span>
+              <span class="reviews">(38)</span>
+            </div>
+            <div class="price-line">
+              <span class="from-text">from</span>
+              <span class="price">₹3,610</span>
+              <span class="per-adult">per adult</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <button class="carousel-btn right" aria-label="next-holiday">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ====== Iconic Places Row ====== -->
+<section class="iconic-section">
+  <div class="container">
+    <h2 class="section-title">Iconic places you need to see</h2>
+
+    <div class="iconic-row-wrapper">
+  <button class="row-chevron" aria-hidden="true">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <div class="iconic-cards-row">
+        <a class="iconic-card" href="#">
+          <img src="images/image 18.jpg" alt="Rome, Italy">
+          <div class="iconic-title">Rome, Italy</div>
+        </a>
+
+        <a class="iconic-card" href="#">
+          <img src="images/image 19.jpg" alt="Paris, France">
+          <div class="iconic-title">Paris, France</div>
+        </a>
+
+        <a class="iconic-card" href="#">
+          <img src="images/image 20.jpg" alt="Las Vegas">
+          <div class="iconic-title">Las Vegas, NV</div>
+        </a>
+
+        <a class="iconic-card" href="#">
+          <img src="images/image 21.jpg" alt="Reykjavik">
+          <div class="iconic-title">Reykjavik, Iceland</div>
+        </a>
+      </div>
+
+      <!-- right chevron indicator  -->
+      <button class="row-chevron" aria-hidden="true">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ====== Sponsored Promo (two-column) ====== -->
+<section class="sponsored-section">
+  <div class="container sponsored-grid">
+    <div class="sponsored-image">
+      <img src="images/image 22.jpg" alt="Watch the Wanderer">
+    </div>
+
+    <div class="sponsored-content">
+      <div class="sponsored-label">
+        <i class="fa-solid fa-owl"></i> Sponsored by <a href="#" class="sponsor-link">Wanderlab</a>
+      </div>
+
+      <h2 class="sponsored-heading">Watch The Wanderer</h2>
+      <p class="sponsored-copy">
+        Tripadvisor’s award-winning travel series, now streaming on Amazon Prime Video.
+      </p>
+
+      <button class="btn-learn">Learn more</button>
+    </div>
+  </div>
+</section>
+<!-- ====== Travellers' Choice Hero ====== -->
+<section class="winners-hero">
+  <div class="winners-container">
+    <div class="winners-left">
+      <div class="winners-badge">
+        <img src="images/image 23.jpg" alt="badge" />
+        <!-- replace above with small badge asset if available -->
+      </div>
+
+      <h1 class="winners-title">
+        Travellers' <br />
+        Choice <br />
+        Awards Best <br />
+        of the Best
+      </h1>
+
+      <p class="winners-sub">
+        Among our top 1% of places, stays, eats, and experiences—decided by you.
+      </p>
+
+      <button class="btn-see-winners">See the winners</button>
+    </div>
+
+    <div class="winners-right">
+      <div class="winners-art">
+        <!-- main image; swap with your photo file path or uploaded asset -->
+        <img src="images/image 24.jpg" alt="parasailing over water" />
+        <!-- decorative green/yellow circles are created with pseudo elements in CSS -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== Themed Collections Section ====== -->
+
+<section class="themed-section">
+  <div class="container">
+    <h2 class="section-title">Browse themed collections</h2>
+
+    <div class="themed-row-wrapper">
+      <button class="carousel-btn themed-left" aria-label="previous-themed">
+    <i class="fa-solid fa-chevron-left"></i>
+  </button>
+      <div class="themed-cards-row">
+        <!-- Card 1 -->
+        <article class="themed-card">
+          <a class="themed-card-media" href="#">
+            <img src="images/image 25.jpg" alt="Winter in Tokyo">
+            <div class="themed-card-title">Winter in Tokyo</div>
+          </a>
+          <p class="themed-card-sub">See what makes this place so magical at this time of year</p>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="themed-card">
+          <a class="themed-card-media" href="#">
+            <img src="images/image 26.jpg" alt="Copenhagen hygge">
+            <div class="themed-card-title">Sample Copenhagen's “hygge” life</div>
+          </a>
+          <p class="themed-card-sub">Relax and get cosy the Danish way</p>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="themed-card">
+          <a class="themed-card-media" href="#">
+            <img src="images/image 27.jpg" alt="Wizarding World">
+            <div class="themed-card-title">Visit the Wizarding World</div>
+          </a>
+          <p class="themed-card-sub">Tours and experiences for Potterheads</p>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="themed-card">
+          <a class="themed-card-media" href="#">
+            <img src="images/image 28.jpg" alt="Bavaria brews">
+            <div class="themed-card-title">Bavaria’s best brews</div>
+          </a>
+          <p class="themed-card-sub">Sip your way through the city</p>
+        </article>
+      </div>
+ 
+       <button class="carousel-btn themed-right" aria-label="next-themed">
+    <i class="fa-solid fa-chevron-right"></i>
+  </button>
+      </button>
+    </div>
+  </div>
+</section>
+<!-- ====== Site Footer ====== -->
+<footer class="site-footer" aria-label="Site footer">
+  <div class="footer-top container">
+    <div class="footer-col">
+      <h4>About Tripadvisor</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Resources and Policies</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Trust &amp; Safety</a></li>
+        <li><a href="#">Contact us</a></li>
+        <li><a href="#">Tripadvisor Technology Blog</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#">Write a review</a></li>
+        <li><a href="#">Add a Place</a></li>
+        <li><a href="#">Join</a></li>
+        <li><a href="#">Travellers' Choice</a></li>
+        <li><a href="#">Help Centre</a></li>
+        <li><a href="#">Travel Stories</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Do Business With Us</h4>
+      <ul>
+        <li><a href="#">Owners &amp; DMO/CVB</a></li>
+        <li><a href="#">Business Advantage</a></li>
+        <li><a href="#">Sponsored Placements</a></li>
+        <li><a href="#">Advertise with Us</a></li>
+        <li><a href="#">Access our Content API</a></li>
+        <li><a href="#">Get The App</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col footer-last">
+      <h4>Tripadvisor Sites</h4>
+      <p class="footer-note">Book tours and attraction tickets on <a href="#">Viator</a></p>
+
+      <div class="footer-controls">
+        <div class="select-pill">
+          <button class="select-btn">₹ INR <i class="fa-solid fa-caret-down"></i></button>
+        </div>
+        <div class="select-pill">
+          <button class="select-btn">India <i class="fa-solid fa-caret-down"></i></button>
+        </div>
+      </div>
+
+      <div class="social-row">
+        <a href="#" class="social"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="social"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" class="social"><i class="fa-brands fa-pinterest-p"></i></a>
+        <a href="#" class="social"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="social"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-middle container">
+    <div class="brand-row">
+      <div class="brand">
+        <i class="fa-solid fa-owl footer-owl"></i>
+        <span>© 2025 Tripadvisor LLC All rights reserved.</span>
+      </div>
+
+      <nav class="legal-links" aria-label="Legal and policies">
+        <a href="#">Terms of Use</a>
+        <a href="#">Privacy and Cookies Statement</a>
+        <a href="#">Cookie consent</a>
+        <a href="#">Site Map</a>
+        <a href="#">How the site works</a>
+        <a href="#">Contact us</a>
+        <a href="#">Accessibility Statement</a>
+      </nav>
+    </div>
+
+    <p class="region-note">
+      This is the version of our website addressed to speakers of English in India. If you are a resident of another country or
+      region, please select the appropriate version of Tripadvisor for your country or region in the drop-down menu.
+      <a href="#" class="read-more">Read more</a>
+    </p>
+  </div>
+</footer>
+
+<!-- Floating Ask Ollie CTA -->
+<button class="ask-ollie" aria-label="Ask Ollie">
+  <span class="spark">✨</span> Ask Ollie
+</button>
+
+
+</body>
+</html>
